@@ -1,5 +1,5 @@
 org_name: nullstone
-name: aws-ecr-lifeycle
+name: aws-ecr-lifecycle
 friendly_name: ECR Lifecycle
 description: Adds a lifecycle policy to prune old images from the app's ECR container registry.
 category: capability

@@ -1,4 +1,4 @@
-# aws-ecr-lifeycle
+# aws-ecr-lifecycle
 
 Nullstone capability that attaches an [ECR lifecycle policy](https://docs.aws.amazon.com/AmazonECR/latest/userguide/LifecyclePolicies.html)
 to the ECR repository backing a container-image app, pruning old images to reduce vulnerability-scan
